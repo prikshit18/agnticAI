@@ -1,0 +1,2 @@
+# agnticAI
+mini assignment
